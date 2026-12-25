@@ -1,4 +1,4 @@
-/* KapiReadability – zdania, sylaby, wskaźniki i uwagi do tekstu; działa też w Node. Uwagi mają położenie [od, do) w tekście. */
+/* CappyReadability – zdania, sylaby, wskaźniki i uwagi do tekstu; działa też w Node. Uwagi mają położenie [od, do) w tekście. */
 (function (g) {
   'use strict';
   const A = {}, S = g.SLO || (typeof require !== 'undefined' ? require('./slownik.js') : null);

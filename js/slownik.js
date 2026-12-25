@@ -1,4 +1,4 @@
-/* KapiReadability – prostsze zamienniki, rozwinięcia skrótów i czasowniki poleceń */
+/* CappyReadability – prostsze zamienniki, rozwinięcia skrótów i czasowniki poleceń */
 (function (g) {
   'use strict';
   const S = g.SLO = {}, pary = t => t.trim().split('\n').map(x => { const [from, to] = x.split('=').map(y => y.trim()); return { from, to }; });
