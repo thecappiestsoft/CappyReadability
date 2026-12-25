@@ -1,5 +1,7 @@
 # CappyReadability – czy uczniowie to zrozumieją?
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyReadability na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappyreadability/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyReadability/**
 
 Narzędzie dla nauczyciela. Wklejasz polecenie, kartkówkę albo list do rodziców, a aplikacja zaznacza trudne miejsca i podpowiada prostsze słowa.
